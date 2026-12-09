@@ -1,0 +1,19 @@
+html {
+  height: 100%;
+  background: /* =========================
+   GLOBAL / RESET....
+========================= */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Zen Dots", sans-serif;
+  background-color: #1b0031;
+  color: #FFDC00;
+  background-image: url("pinkDesign.jpg");
+  background-size: cover;
+  background-repeat: repeat-y;
+  background-attachment: fixed;
+}
